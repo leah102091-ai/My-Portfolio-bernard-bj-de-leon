@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Work</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="navbar">
+    <a href="index.html" class="logo">👨‍💻</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+    </div>
+  </div>
+
+  <section class="work-section">
+    <h1>My Work</h1>
+    <p>Here are some of my recent designs and creative projects.</p>
+
+    <div class="work-gallery">
+      <!-- Image Projects -->
+      <div class="work-item">
+        <p>BUHAY ESTUDYANTE</p>
+        <img src="images/Black Blue Vintage Work Scrapbook Portfolio Cover Template.jpg" alt="Project 1">
+        
+        
+      </div>
+
+      <div class="work-item">
+        <p>Business Flyers</p>
+        <img src="images/1.png" alt="Project 2">
+        <img src="images/2.png" alt="Project 2">
+        <img src="images/3.png" alt="Project 2">
+        <img src="images/4.png" alt="Project 2">
+        
+       
+      </div>
+
+      <div class="work-item">
+        <p>LogIn System</p>
+        <img src="images/download.png" alt="Project 3">
+       
+        
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Bernard BJ De Leon. All rights reserved.</p>
+  </footer>
+  <script>
+  const btn = document.getElementById("scrollTopBtn");
+  window.onscroll = function() {
+    if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+      btn.style.display = "block";
+    } else {
+      btn.style.display = "none";
+    }
+  };
+  btn.onclick = function() {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+</script>
+
+</body>
+</html>

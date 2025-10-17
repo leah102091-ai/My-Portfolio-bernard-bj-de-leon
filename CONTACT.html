@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="navbar">
+        <a href="index.html" class="logo">🌐</a>
+        <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    
+</div>
+
+    </div>
+
+    <div class="contact-section">
+        <h2>Fill Up the Form</h2>
+        <form action="thankyou.html" method="get" class="contact-form">
+            
+        <form onsubmit="showThankYou(event)">
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="mobile">Mobile Number:</label>
+    <input type="tel" id="mobile" name="mobile" required>
+
+    <label for="message">Message:</label>
+    <textarea id="message" name="message" rows="4" required></textarea>
+
+    <button type="submit" class="send-btn">Send</button>
+</form>
+
+    </div>
+    <script>
+function showThankYou(event) {
+    event.preventDefault(); // stop page refresh
+    alert("THANK YOU");
+}
+</script>
+   <footer>
+    <p>© 2025 Bernard BJ De Leon. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
